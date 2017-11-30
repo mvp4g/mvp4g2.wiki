@@ -12,5 +12,5 @@ Also, Mvp4g2 should be a small, tiny framework. So, we removed some features of 
 
 **Feature Comparison**   
 Feature | Mvp4g | Mvp4g2 |
-| ----------------------------------------------------: | --------------------: | --------------------: |
+| ---------------------------------------------------- | -------------------- | -------------------- |
 | Laoder at application start | No | Implemented |
