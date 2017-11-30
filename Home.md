@@ -1,4 +1,4 @@
-Welcome to the mvp4g wiki!
+***Welcome to the mvp4g wiki!***
 
 Here you will find a lot of useful informations about mvp4g2. 
 
@@ -6,6 +6,7 @@ If you have any questions about the framework, please use the [Mvp4g Google Grou
 
 The current version of Mvp4g is tested with the latest GWT version. For more information, please see: ....***ToDo***
 
+### Learn Mvp4g 
 To help you understand the framework, Mvp4g comes with tutorials and examples. Because of the fact, that Mvp4g2 is based on the ideas of Mvp4g, you can look into the tutorials of Mvp4g, to get  an idea how Mvp4g2 will work.  
 
 #### Tutorial
