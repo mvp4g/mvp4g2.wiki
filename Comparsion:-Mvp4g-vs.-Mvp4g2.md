@@ -14,4 +14,8 @@ Also, Mvp4g2 should be a small, tiny framework. So, we removed some features of 
 
 | Feature | Mvp4g | Mvp4g2 |
 | :--- | :---: | :---: |
-| Laoder at application start | No | Implemented |
+| Loader at application start | No | Implemented |
+| Event bus interface | Yes | Yes |
+| Place Management | Yes | Yes |
+| Custom Place Management | Yes | Not planned |
+
