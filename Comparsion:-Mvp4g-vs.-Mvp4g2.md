@@ -10,7 +10,7 @@ Using APT instead of GWT generators brings some major changes:
 2. No replacement-rules, no generate-with-rules, etc.
 Also, Mvp4g2 should be a small, tiny framework. So, we removed some features of Mvp4g. If you are missing something, feel free to contact us.
 
-**Feature Comparison**
+**Feature Comparison**   
 Feature | Mvp4g | Mvp4g2 |
 | ----------------------------------------------------: | --------------------: | --------------------: |
 | Laoder at application start | No | Implemented |
