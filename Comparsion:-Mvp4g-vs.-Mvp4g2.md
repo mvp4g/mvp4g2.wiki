@@ -7,7 +7,7 @@ GWT 3 will remove the GWT generators feature. Therefore all GWT generators based
 
 Using APT instead of GWT generators brings some major changes:
 1. APT are triggered during the Java compile step in opposite to GWT generators which where triggered during the GWT compile step
-2. No replacement-rules, no generate-with-rules, etc.
+2. No replacement-rules, no generate-with-rules, etc.     
 Also, Mvp4g2 should be a small, tiny framework. So, we removed some features of Mvp4g. If you are missing something, feel free to contact us.
 
 **Feature Comparison**   
