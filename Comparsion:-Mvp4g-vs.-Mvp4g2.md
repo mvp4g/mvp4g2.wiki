@@ -21,3 +21,5 @@ If you are missing something, feel free to contact us.
 | Place Management | Yes | Yes |
 | Custom Place Management | Yes | Not planned |
 
+**ToDo: List features**
+
