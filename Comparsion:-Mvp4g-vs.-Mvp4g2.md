@@ -11,5 +11,6 @@ Using APT instead of GWT generators brings some major changes:
 Also, Mvp4g2 should be a small, tiny framework. So, we removed some features of Mvp4g. If you are missing something, feel free to contact us.
 
 **Feature Comparison**
+Feature | Mvp4g | Mvp4g2 |
 | ----------------------------------------------------: | --------------------: | --------------------: |
 | Laoder at application start | No | Implemented |
