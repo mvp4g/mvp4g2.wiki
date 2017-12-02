@@ -22,5 +22,6 @@ If you are missing something, feel free to contact us.
 | Custom Place Management | Yes | Not planned |
 | Broadcast events | Yes | No |
 
+
 **ToDo: List features**
 
