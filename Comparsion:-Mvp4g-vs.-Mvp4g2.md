@@ -28,7 +28,7 @@ If you are missing something, feel free to contact us.
 | Activate/Deactivate event feature | Yes | Planned |
 | Pass event feature | Yes | Yes |
 | onBefore event feature | Yes | Improved |
-| view delegate | Possible | Default |
+| view delegate support | Possible | Default |
 | inject view into presenter | Yes | Yes |
 | inject presenter into view | No | Yes |
 | support for EventHandler | Yes | Yes |
