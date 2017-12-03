@@ -7,10 +7,12 @@ GWT 3 will remove the GWT generators feature. Therefore all GWT generators based
 
 Using APT instead of GWT generators brings some major changes:
 1. APT are triggered during the Java compile step in opposite to GWT generators which is triggered during the GWT compile
-2. No replacement-rules, no generate-with-rules, etc.
+2. APT is a different approach compared to GWT generators. Things, which are quite easy to do with GWT generators are impossible to do with APT
+3. No replacement-rules, no generate-with-rules, etc.
  
 Also, Mvp4g2 should be a small, tiny framework. So, we removed some features of Mvp4g, we think that they aren't be used.   
-If you are missing something, feel free to contact ume.
+
+If you are missing something, feel free to contact us.
 
 **Feature Comparison**   
 
@@ -23,6 +25,7 @@ If you are missing something, feel free to contact ume.
 | Broadcast events | Yes | No |
 | Debug feature | Yes | Yes |
 | Filter event feature | Yes | Yes |
+| Activate/Deactivate event feature | Yes | Planned |
 | Pass event feature | Yes | Yes |
 | onBefore event feature | Yes | Improved |
 | view delegate | Possible | Default |
@@ -32,6 +35,25 @@ If you are missing something, feel free to contact ume.
 | Multi module support | Yes | Planned |
 | Cycle view feature | Yes | No |
 
+## Dependencies
+Mvp4g needs the following libs to run:
 
-**ToDo: List features**
+* GWT 
+* GIN
+* guice-assistedinject 
+* GUICE 
+* AOPAllience 
+* javax.inject
+
+Mvp4g2 depends on 
+
+* elemental2-dom
+
+on the client side.
+
+The Mvp4g2 processor depends on
+
+* Mvp4g2
+* JavaPoet
+
 
