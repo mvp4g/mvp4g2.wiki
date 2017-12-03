@@ -22,9 +22,12 @@ If you are missing something, feel free to contact ume.
 | Custom Place Management | Yes | Not planned |
 | Broadcast events | Yes | No |
 | Debug feature | Yes | Yes |
-| Filter events | Yes | Yes |
-| Pass events | Yes | Yes |
-| onBefore events | Yes | Improved |
+| Filter event feature | Yes | Yes |
+| Pass event feature | Yes | Yes |
+| onBefore event feature | Yes | Improved |
+| view delegate | Possible | Default |
+| inject view into presenter | Yes | Yes |
+| inject presenter into view | No | Yes |
 
 
 **ToDo: List features**
