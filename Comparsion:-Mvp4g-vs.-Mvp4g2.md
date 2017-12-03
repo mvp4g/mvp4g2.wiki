@@ -28,6 +28,7 @@ If you are missing something, feel free to contact ume.
 | view delegate | Possible | Default |
 | inject view into presenter | Yes | Yes |
 | inject presenter into view | No | Yes |
+| support for EventHandler | Yes | Yes |
 
 
 **ToDo: List features**
