@@ -30,7 +30,7 @@ If you are missing something, feel free to contact ume.
 | inject presenter into view | No | Yes |
 | support for EventHandler | Yes | Yes |
 | Multi module support | Yes | Planned |
-| Cycle view | Yes | No |
+| Cycle view feature | Yes | No |
 
 
 **ToDo: List features**
