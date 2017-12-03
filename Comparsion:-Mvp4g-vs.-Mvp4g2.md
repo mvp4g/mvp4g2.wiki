@@ -10,7 +10,7 @@ Using APT instead of GWT generators brings some major changes:
 2. No replacement-rules, no generate-with-rules, etc.
  
 Also, Mvp4g2 should be a small, tiny framework. So, we removed some features of Mvp4g, we think that they aren't be used.   
-If you are missing something, feel free to contact us.
+If you are missing something, feel free to contact ume.
 
 **Feature Comparison**   
 
@@ -21,6 +21,10 @@ If you are missing something, feel free to contact us.
 | Place Management | Yes | Yes |
 | Custom Place Management | Yes | Not planned |
 | Broadcast events | Yes | No |
+| Debug feature | Yes | Yes |
+| Filter events | Yes | Yes |
+| Pass events | Yes | Yes |
+| onBefore events | Yes | Improved |
 
 
 **ToDo: List features**
