@@ -25,7 +25,7 @@ If you are missing something, feel free to contact us.
 | Broadcast events | Yes | No |
 | Debug feature | Yes | Yes |
 | Filter event feature | Yes | Yes |
-| Activate/Deactivate event feature | Yes | Planned |
+| Activate/Deactivate event feature | Yes | Yes |
 | Passive event feature | Yes | Yes |
 | Pass event feature | Yes | Yes |
 | onBefore event feature | Yes | Improved |
