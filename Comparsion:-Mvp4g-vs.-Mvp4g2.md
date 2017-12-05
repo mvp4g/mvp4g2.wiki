@@ -26,6 +26,7 @@ If you are missing something, feel free to contact us.
 | Debug feature | Yes | Yes |
 | Filter event feature | Yes | Yes |
 | Activate/Deactivate event feature | Yes | Planned |
+| Passive event feature | Yes | Yes |
 | Pass event feature | Yes | Yes |
 | onBefore event feature | Yes | Improved |
 | view delegate support | Possible | Default |
