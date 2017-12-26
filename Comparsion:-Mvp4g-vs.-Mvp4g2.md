@@ -23,6 +23,7 @@ If you are missing something, feel free to contact us.
 | Place Management | Yes | Yes |
 | Custom Place Management | Yes | Not planned |
 | Broadcast events | Yes | No |
+| Annotated method in handler / presenter to mark as event handler | No | Yes |
 | Debug feature | Yes | Yes |
 | Filter event feature | Yes | Yes |
 | Activate/Deactivate event feature | Yes | Yes |
