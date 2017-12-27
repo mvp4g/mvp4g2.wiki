@@ -1,7 +1,7 @@
-**If you have other questions about the framework or would like further information about a question, just let me know by leaving a message on the FAQ discussion in the [Mvp4g Google group] (http://groups.google.com/group/mvp4g/).**
+If you have other questions about the framework or would like further information about a question, just let me know by leaving a message on the FAQ discussion in the [Mvp4g Google group}(http://groups.google.com/group/mvp4g/) or the [Mvp4g Gitter room](https://gitter.im/mvp4g/mvp4g).
 
-####General
-#####What's the class diagram of the framework?
+#### General
+##### What's the class diagram of the framework?
 
 ![class diagram](https://github.com/mvp4g/mvp4g/blob/master/etc/uml/mvp4g_class_diagram_overview.png)
 
