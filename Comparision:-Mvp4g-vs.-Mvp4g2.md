@@ -34,7 +34,7 @@ If you are missing something, feel free to contact us.
 | inject view into presenter | Yes | Yes |
 | inject presenter into view | No | Yes |
 | support for EventHandler | Yes | Yes |
-| support for multiple presenter feature | Yes | Planned |
+| support for multiple presenter feature | Yes | Yes |
 | Multi module support | Yes | Planned |
 | Cycle view feature | Yes | No |
 
