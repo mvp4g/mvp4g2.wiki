@@ -33,7 +33,7 @@ If you are missing something, feel free to contact us.
 | view delegate support | Possible | Default |
 | inject view into presenter | Yes | Yes |
 | inject presenter into view | No | Yes |
-| support for EventHandler | Yes | Yes |
+| support for handler (presenter without view) | Yes | Yes |
 | support for multiple presenter feature | Yes | Yes |
 | Multi module support | Yes | Planned |
 | Cycle view feature | Yes | No |
