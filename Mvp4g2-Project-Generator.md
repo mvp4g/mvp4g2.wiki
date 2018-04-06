@@ -10,6 +10,14 @@ configurated and generated the project, you will get a zip file containing the r
 Keep in mind, Mvp4g2 helps you to structure your application. Navigation, history and confirmation will work. It is not
 a widget library. So, the views are nearly empty. It is up to you to implement the views.
 
+**Note:**
+
+The implementation of the generator uses Mvp4g2, GXT and is based on GWT 2.8.2! The generated project requires in this
+version GWT 2.8.2 and Java 8. The generated Mvp4g2 source code will work with J2CL / GWT 3 once all dependies to GWT 
+2.8.2 are replaced. You have to choose a widget set, that will work with J2CL / GWT 3.
+
+**This generator nor Mvp4g2 will make any source code compatible with J2CL / GWT 3.**
+
 ## Configuration
 
 ### Project Meta Data
@@ -42,6 +50,11 @@ In this field set you can define which features of Mvp4g2 are generated into the
 
 #### Application Loader
 
+If checked, a [Application Loader](https://github.com/mvp4g/mvp4g2/wiki/02.-Application-Loader) will be added to the project.
+
+#### Debug Support
+
+if checked, the [Debug](https://github.com/mvp4g/mvp4g2/wiki/03.-Defining-an-Event-Bus#logs) annotation will be generated inside the event bus.
 
 
 
