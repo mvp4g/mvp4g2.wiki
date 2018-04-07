@@ -95,7 +95,7 @@ There are three buttons:
 
 In case you add or edit a screen, a window will open.
 
-![Add or edit screen data] (https://github.com/mvp4g/mvp4g2/blob/master/etc/wiki/images/PresenterDataWindow.png)
+![Add or edit screen data](https://github.com/mvp4g/mvp4g2/blob/master/etc/wiki/images/PresenterDataWindow.png)
 
 Using this window, you can:
 
