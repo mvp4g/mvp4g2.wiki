@@ -104,4 +104,4 @@ Using this window, you can:
 3. view creation method:
   - view is created by framework: the instance of the view will be created by the framwork (using 'new')
   - view is created by presenter: the instance of the view has to be created by the developer
-6. enable navigation confirmation
+4. enable navigation confirmation
