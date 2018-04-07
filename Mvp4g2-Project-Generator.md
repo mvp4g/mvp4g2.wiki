@@ -52,7 +52,7 @@ The widget library that will be used for the code generation. At the moment the 
 
 - GXT GPL 4.0.0
 
-**Note: The native GWT and the GXT GPL 4.0.0 widget sets will not work with J2CL / GWT 3!**
+**Note:** The native GWT and the GXT GPL 4.0.0 widget sets will not work with J2CL / GWT 3!
 
 ### Application Meta Data
 
