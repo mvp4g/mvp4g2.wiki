@@ -37,7 +37,7 @@ If you are missing something, feel free to contact us.
 | support for multiple presenter feature | Yes | Yes |
 | Multi module support | Yes | Planned |
 | Cycle view feature | Yes | No |
-| HTML 5 History Support | Yes | No |
+| HTML 5 History Support | Yes | Default |
 | Custom Place Service | Yes | No |
 | Hyperlink History Token | Yes | No |
 
