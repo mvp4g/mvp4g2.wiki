@@ -40,6 +40,7 @@ If you are missing something, feel free to contact us.
 | HTML 5 History Support | Yes | Default |
 | Custom Place Service | Yes | No |
 | Hyperlink History Token | Yes | No |
+| Crawlable History Token | Yes | Yes |
 
 ## Dependencies
 Mvp4g needs the following libs to run:
