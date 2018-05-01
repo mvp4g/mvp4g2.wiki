@@ -21,7 +21,6 @@ If you are missing something, feel free to contact us.
 | Loader at application start | No | Yes |
 | Event bus interface | Yes | Yes |
 | Place Management | Yes | Yes |
-| Custom Place Management | Yes | Not planned |
 | Broadcast events | Yes | No |
 | Annotated method in handler / presenter to add the method as event handler to the event bus | No | Yes |
 | Debug feature | Yes | Yes |
