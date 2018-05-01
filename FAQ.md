@@ -5,7 +5,7 @@ If you have other questions about the framework or would like further informatio
 #### Will Mvp4g2 work with J2CL / GWT 3??
 **Yes, it will!**
 
-Mvp4g2 has no dependencies to GWT nor to any other third party lib that has a dependency to GWT! So we expect, that program based on mvp4g2 will work with J2CL / GWT 3. But, keep in mind, that may be other libs - you are using inside your project - will avoid working with J2CL / GWT 3. In this case your application will not work with J2CL / GWT 3!
+Mvp4g2 has no dependencies to GWT nor to any other third party lib that has a dependency to GWT! So we expect, that programs based on mvp4g2 will work with J2CL / GWT 3. But, keep in mind, that may be other libs - you are using inside your project - will avoid working with J2CL / GWT 3. In this case your application will not work with J2CL / GWT 3!
 
 #### What's a presenter?
 In a MVP architecture, the presenter is in charge of the logic of the application. It acts upon the model and the view. In the Mvp4g2 framework, a presenter is also an object that implements the IsPresenter-interface.
